@@ -1,0 +1,85 @@
+{
+  "updateDate": "2026-11-27",
+  "industryWeightList": [
+    {
+      "rowNum": 1,
+      "tradeDate": "20261127",
+      "csiType": "金融",
+      "csiTypeEn": "Financials",
+      "weightPct": "56.23",
+      "preciseWeight": "56.227372258447361730779249584"
+    },
+    {
+      "rowNum": 2,
+      "tradeDate": "20261127",
+      "csiType": "工业",
+      "csiTypeEn": "Industrials",
+      "weightPct": "10.40",
+      "preciseWeight": "10.401803349466548733912658404"
+    },
+    {
+      "rowNum": 3,
+      "tradeDate": "20261127",
+      "csiType": "公用事业",
+      "csiTypeEn": "Utilities",
+      "weightPct": "5.54",
+      "preciseWeight": "5.539853754295600241949438129"
+    },
+    {
+      "rowNum": 4,
+      "tradeDate": "20261127",
+      "csiType": "医药卫生",
+      "csiTypeEn": "Health Care",
+      "weightPct": "4.81",
+      "preciseWeight": "4.813294246026089951370804888"
+    },
+    {
+      "rowNum": 5,
+      "tradeDate": "20261127",
+      "csiType": "通信服务",
+      "csiTypeEn": "Communication Services",
+      "weightPct": "4.75",
+      "preciseWeight": "4.746924797666916097492839167"
+    },
+    {
+      "rowNum": 6,
+      "tradeDate": "20261127",
+      "csiType": "能源",
+      "csiTypeEn": "Energy",
+      "weightPct": "4.69",
+      "preciseWeight": "4.693296067635361260189718536"
+    },
+    {
+      "rowNum": 7,
+      "tradeDate": "20261127",
+      "csiType": "原材料",
+      "csiTypeEn": "Materials",
+      "weightPct": "4.61",
+      "preciseWeight": "4.606357117662089373413022228"
+    },
+    {
+      "rowNum": 8,
+      "tradeDate": "20261127",
+      "csiType": "可选消费",
+      "csiTypeEn": "Consumer Discretionary",
+      "weightPct": "4.21",
+      "preciseWeight": "4.206063814955496849260656322"
+    },
+    {
+      "rowNum": 9,
+      "tradeDate": "20261127",
+      "csiType": "主要消费",
+      "csiTypeEn": "Consumer Staples",
+      "weightPct": "2.64",
+      "preciseWeight": "2.638630030013194626183425888"
+    },
+    {
+      "rowNum": 10,
+      "tradeDate": "20261127",
+      "csiType": "房地产",
+      "csiTypeEn": "Real Estate",
+      "weightPct": "2.13",
+      "preciseWeight": "2.126404563831341135448186854"
+    }
+  ]
+}

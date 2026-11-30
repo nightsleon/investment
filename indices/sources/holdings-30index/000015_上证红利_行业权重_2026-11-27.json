@@ -1,0 +1,53 @@
+{
+  "updateDate": "2026-11-27",
+  "industryWeightList": [
+    {
+      "rowNum": 1,
+      "tradeDate": "20261127",
+      "csiType": "金融",
+      "csiTypeEn": "Financials",
+      "weightPct": "33.91",
+      "preciseWeight": "33.914505907242446661988906036"
+    },
+    {
+      "rowNum": 2,
+      "tradeDate": "20261127",
+      "csiType": "能源",
+      "csiTypeEn": "Energy",
+      "weightPct": "31.05",
+      "preciseWeight": "31.047040065908008075783044183"
+    },
+    {
+      "rowNum": 3,
+      "tradeDate": "20261127",
+      "csiType": "工业",
+      "csiTypeEn": "Industrials",
+      "weightPct": "20.65",
+      "preciseWeight": "20.646403870034503441332719459"
+    },
+    {
+      "rowNum": 4,
+      "tradeDate": "20261127",
+      "csiType": "原材料",
+      "csiTypeEn": "Materials",
+      "weightPct": "7.48",
+      "preciseWeight": "7.477436207679504762368344834"
+    },
+    {
+      "rowNum": 5,
+      "tradeDate": "20261127",
+      "csiType": "可选消费",
+      "csiTypeEn": "Consumer Discretionary",
+      "weightPct": "5.69",
+      "preciseWeight": "5.689883989948540564943409328"
+    },
+    {
+      "rowNum": 6,
+      "tradeDate": "20261127",
+      "csiType": "主要消费",
+      "csiTypeEn": "Consumer Staples",
+      "weightPct": "1.22",
+      "preciseWeight": "1.224729959186996493583576156"
+    }
+  ]
+}

@@ -213,8 +213,8 @@ def plot_duel_vs_512890(
     c_bench = "#6B7280"  # 512890 作为基准标尺，用稳健中灰
 
     # ── 主图 ──
-    ax_main.plot(df.index, df["norm_duel"], color=color_duel, linewidth=2.2, label=f"{name} ({code}): +{ret_duel:.1f}% (年化 {cagr_duel:.2f}%, 最大回撤 {max_dd_duel:.1f}%)")
-    ax_main.plot(df.index, df["norm_512890"], color=c_bench, linewidth=1.8, linestyle="--", label=f"红利低波ETF (512890 基准): +{ret_512890:.1f}% (年化 {cagr_512890:.2f}%, 最大回撤 {max_dd_512890:.1f}%)")
+    ax_main.plot(df.index, df["norm_duel"], color=color_duel, linewidth=2.2, label=f"{name} ({code}): {ret_duel:+.1f}% (年化 {cagr_duel:.2f}%, 最大回撤 {max_dd_duel:.1f}%)")
+    ax_main.plot(df.index, df["norm_512890"], color=c_bench, linewidth=1.8, linestyle="--", label=f"红利低波ETF (512890 基准): {ret_512890:+.1f}% (年化 {cagr_512890:.2f}%, 最大回撤 {max_dd_512890:.1f}%)")
     ax_main.axhline(100, color="#D1D5DB", linestyle=":", linewidth=0.8)
 
     ax_main.set_title(f"{name} ({code}) vs 华泰柏瑞红利低波 ETF (512890) 实盘对决", fontsize=14, pad=14, weight="bold", color="#111827")
@@ -711,6 +711,24 @@ def main() -> None:
             "华泰 50",
             CHARTS_DIR / "04_501029_五维战力雷达对决看板.png",
         )
+        plot_radar_board_duel(
+            [8.0, 13.0, 11.0, 11.0, 12.0],
+            [18.0, 23.0, 18.0, 12.0, 14.0],
+            [25, 25, 20, 15, 15],
+            "第 5 战：华夏红利质量 ETF vs 华泰红利低波 五维量化对决看板",
+            "华夏质量",
+            "华泰 50",
+            CHARTS_DIR / "05_159758_五维战力雷达对决看板.png",
+        )
+        plot_radar_board_duel(
+            [13.0, 19.5, 15.0, 10.5, 13.5],
+            [18.0, 23.0, 18.0, 12.0, 14.0],
+            [25, 25, 20, 15, 15],
+            "第 6 战：华泰上证红利 ETF vs 华泰红利低波 五维量化对决看板",
+            "华泰上证",
+            "华泰 50",
+            CHARTS_DIR / "06_510880_五维战力雷达对决看板.png",
+        )
 
     if args.bench or (not args.code and not args.all and not args.funnel and not args.radar):
         plot_benchmark_vs_hs300()
@@ -763,6 +781,24 @@ def main() -> None:
             "华宝标普",
             "华泰 50",
             CHARTS_DIR / "04_501029_五维战力雷达对决看板.png",
+        )
+        plot_radar_board_duel(
+            [8.0, 13.0, 11.0, 11.0, 12.0],
+            [18.0, 23.0, 18.0, 12.0, 14.0],
+            [25, 25, 20, 15, 15],
+            "第 5 战：华夏红利质量 ETF vs 华泰红利低波 五维量化对决看板",
+            "华夏质量",
+            "华泰 50",
+            CHARTS_DIR / "05_159758_五维战力雷达对决看板.png",
+        )
+        plot_radar_board_duel(
+            [13.0, 19.5, 15.0, 10.5, 13.5],
+            [18.0, 23.0, 18.0, 12.0, 14.0],
+            [25, 25, 20, 15, 15],
+            "第 6 战：华泰上证红利 ETF vs 华泰红利低波 五维量化对决看板",
+            "华泰上证",
+            "华泰 50",
+            CHARTS_DIR / "06_510880_五维战力雷达对决看板.png",
         )
         battles = [
             ("515100", "景顺长城红利低波100ETF", CHARTS_DIR / "01_515100_vs_512890_对决走势.png"),

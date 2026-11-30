@@ -1,0 +1,77 @@
+{
+  "updateDate": "2026-11-26",
+  "industryWeightList": [
+    {
+      "rowNum": 1,
+      "tradeDate": "20261126",
+      "csiType": "医药卫生",
+      "csiTypeEn": "Health Care",
+      "weightPct": "20.58",
+      "preciseWeight": "20.580292570976155130725524606"
+    },
+    {
+      "rowNum": 2,
+      "tradeDate": "20261126",
+      "csiType": "原材料",
+      "csiTypeEn": "Materials",
+      "weightPct": "18.18",
+      "preciseWeight": "18.180186984465991541463525615"
+    },
+    {
+      "rowNum": 3,
+      "tradeDate": "20261126",
+      "csiType": "信息技术",
+      "csiTypeEn": "Information Technology",
+      "weightPct": "15.98",
+      "preciseWeight": "15.980446253175833791874156964"
+    },
+    {
+      "rowNum": 4,
+      "tradeDate": "20261126",
+      "csiType": "工业",
+      "csiTypeEn": "Industrials",
+      "weightPct": "14.10",
+      "preciseWeight": "14.097082234760603530566957892"
+    },
+    {
+      "rowNum": 5,
+      "tradeDate": "20261126",
+      "csiType": "通信服务",
+      "csiTypeEn": "Communication Services",
+      "weightPct": "8.61",
+      "preciseWeight": "8.607537687995029462930420200"
+    },
+    {
+      "rowNum": 6,
+      "tradeDate": "20261126",
+      "csiType": "主要消费",
+      "csiTypeEn": "Consumer Staples",
+      "weightPct": "7.70",
+      "preciseWeight": "7.701756899732426126165745443"
+    },
+    {
+      "rowNum": 7,
+      "tradeDate": "20261126",
+      "csiType": "公用事业",
+      "csiTypeEn": "Utilities",
+      "weightPct": "5.97",
+      "preciseWeight": "5.972844217040498543898658430"
+    },
+    {
+      "rowNum": 8,
+      "tradeDate": "20261126",
+      "csiType": "可选消费",
+      "csiTypeEn": "Consumer Discretionary",
+      "weightPct": "5.95",
+      "preciseWeight": "5.954072235275045778709729605"
+    },
+    {
+      "rowNum": 9,
+      "tradeDate": "20261126",
+      "csiType": "能源",
+      "csiTypeEn": "Energy",
+      "weightPct": "2.93",
+      "preciseWeight": "2.925780916578416093665281245"
+    }
+  ]
+}
