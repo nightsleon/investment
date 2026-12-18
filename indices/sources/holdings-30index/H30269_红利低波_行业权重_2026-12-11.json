@@ -1,0 +1,85 @@
+{
+  "updateDate": "2026-12-11",
+  "industryWeightList": [
+    {
+      "rowNum": 1,
+      "tradeDate": "20261211",
+      "csiTypeL1": "金融",
+      "csiTypeL1En": "Financials",
+      "weightPct": "56.15",
+      "preciseWeight": "56.154209196591789510141567735"
+    },
+    {
+      "rowNum": 2,
+      "tradeDate": "20261211",
+      "csiTypeL1": "工业",
+      "csiTypeL1En": "Industrials",
+      "weightPct": "10.31",
+      "preciseWeight": "10.306416665078859327071165365"
+    },
+    {
+      "rowNum": 3,
+      "tradeDate": "20261211",
+      "csiTypeL1": "公用事业",
+      "csiTypeL1En": "Utilities",
+      "weightPct": "5.60",
+      "preciseWeight": "5.595651325584954116741408351"
+    },
+    {
+      "rowNum": 4,
+      "tradeDate": "20261211",
+      "csiTypeL1": "通信服务",
+      "csiTypeL1En": "Communication Services",
+      "weightPct": "4.93",
+      "preciseWeight": "4.927229976859474674751251964"
+    },
+    {
+      "rowNum": 5,
+      "tradeDate": "20261211",
+      "csiTypeL1": "医药卫生",
+      "csiTypeL1En": "Health Care",
+      "weightPct": "4.82",
+      "preciseWeight": "4.818221630280605086726399226"
+    },
+    {
+      "rowNum": 6,
+      "tradeDate": "20261211",
+      "csiTypeL1": "能源",
+      "csiTypeL1En": "Energy",
+      "weightPct": "4.50",
+      "preciseWeight": "4.498489878133426348213881068"
+    },
+    {
+      "rowNum": 7,
+      "tradeDate": "20261211",
+      "csiTypeL1": "原材料",
+      "csiTypeL1En": "Materials",
+      "weightPct": "4.49",
+      "preciseWeight": "4.490194207496688062662212516"
+    },
+    {
+      "rowNum": 8,
+      "tradeDate": "20261211",
+      "csiTypeL1": "可选消费",
+      "csiTypeL1En": "Consumer Discretionary",
+      "weightPct": "4.22",
+      "preciseWeight": "4.218504902828546362661143604"
+    },
+    {
+      "rowNum": 9,
+      "tradeDate": "20261211",
+      "csiTypeL1": "主要消费",
+      "csiTypeL1En": "Consumer Staples",
+      "weightPct": "2.85",
+      "preciseWeight": "2.852084923774247162164784703"
+    },
+    {
+      "rowNum": 10,
+      "tradeDate": "20261211",
+      "csiTypeL1": "房地产",
+      "csiTypeL1En": "Real Estate",
+      "weightPct": "2.14",
+      "preciseWeight": "2.138997293371409348866185468"
+    }
+  ]
+}

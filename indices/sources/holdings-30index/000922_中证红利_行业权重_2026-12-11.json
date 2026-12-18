@@ -1,0 +1,85 @@
+{
+  "updateDate": "2026-12-11",
+  "industryWeightList": [
+    {
+      "rowNum": 1,
+      "tradeDate": "20261211",
+      "csiTypeL1": "金融",
+      "csiTypeL1En": "Financials",
+      "weightPct": "26.74",
+      "preciseWeight": "26.741965636422411366750598207"
+    },
+    {
+      "rowNum": 2,
+      "tradeDate": "20261211",
+      "csiTypeL1": "能源",
+      "csiTypeL1En": "Energy",
+      "weightPct": "22.96",
+      "preciseWeight": "22.959360555506039176904304582"
+    },
+    {
+      "rowNum": 3,
+      "tradeDate": "20261211",
+      "csiTypeL1": "工业",
+      "csiTypeL1En": "Industrials",
+      "weightPct": "19.97",
+      "preciseWeight": "19.971109769397889516424702485"
+    },
+    {
+      "rowNum": 4,
+      "tradeDate": "20261211",
+      "csiTypeL1": "原材料",
+      "csiTypeL1En": "Materials",
+      "weightPct": "12.64",
+      "preciseWeight": "12.640905562595432112261148605"
+    },
+    {
+      "rowNum": 5,
+      "tradeDate": "20261211",
+      "csiTypeL1": "可选消费",
+      "csiTypeL1En": "Consumer Discretionary",
+      "weightPct": "8.96",
+      "preciseWeight": "8.962835194314461745317612988"
+    },
+    {
+      "rowNum": 6,
+      "tradeDate": "20261211",
+      "csiTypeL1": "通信服务",
+      "csiTypeL1En": "Communication Services",
+      "weightPct": "3.70",
+      "preciseWeight": "3.699297579400093351331213645"
+    },
+    {
+      "rowNum": 7,
+      "tradeDate": "20261211",
+      "csiTypeL1": "主要消费",
+      "csiTypeL1En": "Consumer Staples",
+      "weightPct": "1.87",
+      "preciseWeight": "1.873936085356327111995818110"
+    },
+    {
+      "rowNum": 8,
+      "tradeDate": "20261211",
+      "csiTypeL1": "公用事业",
+      "csiTypeL1En": "Utilities",
+      "weightPct": "1.74",
+      "preciseWeight": "1.737930480641559208977147196"
+    },
+    {
+      "rowNum": 9,
+      "tradeDate": "20261211",
+      "csiTypeL1": "房地产",
+      "csiTypeL1En": "Real Estate",
+      "weightPct": "1.04",
+      "preciseWeight": "1.039070226225238408391291701"
+    },
+    {
+      "rowNum": 10,
+      "tradeDate": "20261211",
+      "csiTypeL1": "医药卫生",
+      "csiTypeL1En": "Health Care",
+      "weightPct": "0.37",
+      "preciseWeight": "0.373588910140548001646162478"
+    }
+  ]
+}

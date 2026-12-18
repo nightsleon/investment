@@ -661,6 +661,8 @@ def main() -> None:
     parser.add_argument("--radar", action="store_true", help="生成雷达与看板图")
     parser.add_argument("--code", type=str, help="生成指定基金 vs 512890 对战图")
     parser.add_argument("--name", type=str, default="", help="指定基金简称")
+    parser.add_argument("--out", type=str, default="", help="指定对战图输出文件名或路径")
+    parser.add_argument("--battle7", action="store_true", help="仅生成第 7 战对战图与五维看板")
     parser.add_argument("--all", action="store_true", help="批量生成专栏所有对战图与看板图")
     args = parser.parse_args()
 
@@ -729,12 +731,38 @@ def main() -> None:
             "华泰 50",
             CHARTS_DIR / "06_510880_五维战力雷达对决看板.png",
         )
+        plot_radar_board_duel(
+            [15.0, 21.0, 16.0, 11.5, 14.5],
+            [18.0, 23.0, 18.0, 12.0, 14.0],
+            [25, 25, 20, 15, 15],
+            "第 7 战：中证红利 ETF (515180) vs 华泰红利低波 五维量化对决看板",
+            "易方达中证",
+            "华泰 50",
+            CHARTS_DIR / "07_515180_五维战力雷达对决看板.png",
+        )
 
-    if args.bench or (not args.code and not args.all and not args.funnel and not args.radar):
+    if args.bench or (not args.code and not args.all and not args.funnel and not args.radar and not args.battle7):
         plot_benchmark_vs_hs300()
 
     if args.code:
-        plot_duel_vs_512890(args.code, args.name or args.code)
+        out_p = Path(args.out) if args.out else None
+        plot_duel_vs_512890(args.code, args.name or args.code, output_path=out_p)
+
+    if args.battle7:
+        plot_duel_vs_512890(
+            "515180",
+            "易方达中证红利ETF",
+            output_path=CHARTS_DIR / "07_515180_vs_512890_对决走势.png",
+        )
+        plot_radar_board_duel(
+            [15.0, 21.0, 16.0, 11.5, 14.5],
+            [18.0, 23.0, 18.0, 12.0, 14.0],
+            [25, 25, 20, 15, 15],
+            "第 7 战：中证红利 ETF (515180) vs 华泰红利低波 五维量化对决看板",
+            "易方达中证",
+            "华泰 50",
+            CHARTS_DIR / "07_515180_五维战力雷达对决看板.png",
+        )
 
     if args.all:
         plot_benchmark_vs_hs300()
@@ -799,6 +827,15 @@ def main() -> None:
             "华泰上证",
             "华泰 50",
             CHARTS_DIR / "06_510880_五维战力雷达对决看板.png",
+        )
+        plot_radar_board_duel(
+            [15.0, 21.0, 16.0, 11.5, 14.5],
+            [18.0, 23.0, 18.0, 12.0, 14.0],
+            [25, 25, 20, 15, 15],
+            "第 7 战：中证红利 ETF (515180) vs 华泰红利低波 五维量化对决看板",
+            "易方达中证",
+            "华泰 50",
+            CHARTS_DIR / "07_515180_五维战力雷达对决看板.png",
         )
         battles = [
             ("515100", "景顺长城红利低波100ETF", CHARTS_DIR / "01_515100_vs_512890_对决走势.png"),
