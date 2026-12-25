@@ -1,0 +1,193 @@
+{
+  "code": 200,
+  "message": "",
+  "data": {
+    "total": 20,
+    "rows": [
+      {
+        "dateStr": "2026-12-17",
+        "indexcode": null,
+        "indexname": null,
+        "seccode": "300750",
+        "secname": "宁德时代",
+        "trade": "工业",
+        "weight": "15.11"
+      },
+      {
+        "dateStr": "2026-12-17",
+        "indexcode": null,
+        "indexname": null,
+        "seccode": "000333",
+        "secname": "美的集团",
+        "trade": "可选消费",
+        "weight": "14.31"
+      },
+      {
+        "dateStr": "2026-12-17",
+        "indexcode": null,
+        "indexname": null,
+        "seccode": "000651",
+        "secname": "格力电器",
+        "trade": "可选消费",
+        "weight": "6.81"
+      },
+      {
+        "dateStr": "2026-12-17",
+        "indexcode": null,
+        "indexname": null,
+        "seccode": "000858",
+        "secname": "五 粮 液",
+        "trade": "主要消费",
+        "weight": "5.49"
+      },
+      {
+        "dateStr": "2026-12-17",
+        "indexcode": null,
+        "indexname": null,
+        "seccode": "002415",
+        "secname": "海康威视",
+        "trade": "信息技术",
+        "weight": "5.26"
+      },
+      {
+        "dateStr": "2026-12-17",
+        "indexcode": null,
+        "indexname": null,
+        "seccode": "300760",
+        "secname": "迈瑞医疗",
+        "trade": "医药卫生",
+        "weight": "4.43"
+      },
+      {
+        "dateStr": "2026-12-17",
+        "indexcode": null,
+        "indexname": null,
+        "seccode": "002714",
+        "secname": "牧原股份",
+        "trade": "主要消费",
+        "weight": "4.3"
+      },
+      {
+        "dateStr": "2026-12-17",
+        "indexcode": null,
+        "indexname": null,
+        "seccode": "000338",
+        "secname": "潍柴动力",
+        "trade": "工业",
+        "weight": "3.92"
+      },
+      {
+        "dateStr": "2026-12-17",
+        "indexcode": null,
+        "indexname": null,
+        "seccode": "002352",
+        "secname": "顺丰控股",
+        "trade": "工业",
+        "weight": "3"
+      },
+      {
+        "dateStr": "2026-12-17",
+        "indexcode": null,
+        "indexname": null,
+        "seccode": "000568",
+        "secname": "泸州老窖",
+        "trade": "主要消费",
+        "weight": "2.63"
+      },
+      {
+        "dateStr": "2026-12-17",
+        "indexcode": null,
+        "indexname": null,
+        "seccode": "002027",
+        "secname": "分众传媒",
+        "trade": "可选消费",
+        "weight": "--"
+      },
+      {
+        "dateStr": "2026-12-17",
+        "indexcode": null,
+        "indexname": null,
+        "seccode": "000425",
+        "secname": "徐工机械",
+        "trade": "工业",
+        "weight": "--"
+      },
+      {
+        "dateStr": "2026-12-17",
+        "indexcode": null,
+        "indexname": null,
+        "seccode": "002422",
+        "secname": "科伦药业",
+        "trade": "医药卫生",
+        "weight": "--"
+      },
+      {
+        "dateStr": "2026-12-17",
+        "indexcode": null,
+        "indexname": null,
+        "seccode": "300433",
+        "secname": "蓝思科技",
+        "trade": "信息技术",
+        "weight": "--"
+      },
+      {
+        "dateStr": "2026-12-17",
+        "indexcode": null,
+        "indexname": null,
+        "seccode": "000975",
+        "secname": "山金国际",
+        "trade": "原材料",
+        "weight": "--"
+      },
+      {
+        "dateStr": "2026-12-17",
+        "indexcode": null,
+        "indexname": null,
+        "seccode": "000807",
+        "secname": "云铝股份",
+        "trade": "原材料",
+        "weight": "--"
+      },
+      {
+        "dateStr": "2026-12-17",
+        "indexcode": null,
+        "indexname": null,
+        "seccode": "300017",
+        "secname": "网宿科技",
+        "trade": "信息技术",
+        "weight": "--"
+      },
+      {
+        "dateStr": "2026-12-17",
+        "indexcode": null,
+        "indexname": null,
+        "seccode": "002001",
+        "secname": "新 和 成",
+        "trade": "原材料",
+        "weight": "--"
+      },
+      {
+        "dateStr": "2026-12-17",
+        "indexcode": null,
+        "indexname": null,
+        "seccode": "000933",
+        "secname": "神火股份",
+        "trade": "原材料",
+        "weight": "--"
+      },
+      {
+        "dateStr": "2026-12-17",
+        "indexcode": null,
+        "indexname": null,
+        "seccode": "000630",
+        "secname": "铜陵有色",
+        "trade": "原材料",
+        "weight": "--"
+      }
+    ],
+    "status": false,
+    "msg": null
+  },
+  "total": 40,
+  "sampleDate": ""
+}

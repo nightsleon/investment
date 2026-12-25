@@ -1,0 +1,71 @@
+{
+  "code": 200,
+  "message": "2026-12-17",
+  "data": [
+    {
+      "trade": "工业",
+      "tradeEn": "Industrials",
+      "indexcode": "399324",
+      "rate": 1,
+      "weight": 26.9527,
+      "weightPercent": 0.2695,
+      "code": "C03"
+    },
+    {
+      "trade": "可选消费",
+      "tradeEn": "Consumer Discretionary",
+      "indexcode": "399324",
+      "rate": 2,
+      "weight": 25.5131,
+      "weightPercent": 0.2551,
+      "code": "C04"
+    },
+    {
+      "trade": "主要消费",
+      "tradeEn": "Consumer Staples",
+      "indexcode": "399324",
+      "rate": 3,
+      "weight": 13.5551,
+      "weightPercent": 0.1356,
+      "code": "C05"
+    },
+    {
+      "trade": "原材料",
+      "tradeEn": "Materials",
+      "indexcode": "399324",
+      "rate": 4,
+      "weight": 13.324,
+      "weightPercent": 0.1332,
+      "code": "C02"
+    },
+    {
+      "trade": "信息技术",
+      "tradeEn": "Information Technology",
+      "indexcode": "399324",
+      "rate": 5,
+      "weight": 11.0912,
+      "weightPercent": 0.1109,
+      "code": "C08"
+    },
+    {
+      "trade": "医药卫生",
+      "tradeEn": "Health Care",
+      "indexcode": "399324",
+      "rate": 6,
+      "weight": 8.7342,
+      "weightPercent": 0.0873,
+      "code": "C06"
+    },
+    {
+      "trade": "电信业务",
+      "tradeEn": "Telecommunication Services",
+      "indexcode": "399324",
+      "rate": 7,
+      "weight": 0.8298,
+      "weightPercent": 0.0083,
+      "code": "C09"
+    }
+  ],
+  "total": 0,
+  "sampleDate": ""
+}

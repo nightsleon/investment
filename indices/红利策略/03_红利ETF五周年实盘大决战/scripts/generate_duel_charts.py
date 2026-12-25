@@ -663,6 +663,9 @@ def main() -> None:
     parser.add_argument("--name", type=str, default="", help="指定基金简称")
     parser.add_argument("--out", type=str, default="", help="指定对战图输出文件名或路径")
     parser.add_argument("--battle7", action="store_true", help="仅生成第 7 战对战图与五维看板")
+    parser.add_argument("--battle8", action="store_true", help="仅生成第 8 战对战图与五维看板")
+    parser.add_argument("--battle9", action="store_true", help="仅生成第 9 战对战图与五维看板")
+    parser.add_argument("--battle10", action="store_true", help="仅生成收官番外篇 (007751) 对战图与五维看板")
     parser.add_argument("--all", action="store_true", help="批量生成专栏所有对战图与看板图")
     args = parser.parse_args()
 
@@ -740,8 +743,35 @@ def main() -> None:
             "华泰 50",
             CHARTS_DIR / "07_515180_五维战力雷达对决看板.png",
         )
+        plot_radar_board_duel(
+            [9.0, 10.0, 8.0, 6.5, 11.5],
+            [18.0, 23.0, 18.0, 12.0, 14.0],
+            [25, 25, 20, 15, 15],
+            "第 8 战：工银深证红利 ETF vs 华泰红利低波 五维量化对决看板",
+            "工银深证",
+            "华泰 50",
+            CHARTS_DIR / "08_159905_五维战力雷达对决看板.png",
+        )
+        plot_radar_board_duel(
+            [11.5, 11.5, 12.5, 11.5, 12.5],
+            [18.0, 23.0, 18.0, 12.0, 14.0],
+            [25, 25, 20, 15, 15],
+            "第 9 战：博时港股红利 ETF vs 华泰红利低波 五维量化对决看板",
+            "博时港股",
+            "华泰 50",
+            CHARTS_DIR / "09_513690_五维战力雷达对决看板.png",
+        )
+        plot_radar_board_duel(
+            [15.5, 22.0, 16.5, 12.5, 12.0],
+            [18.0, 23.0, 18.0, 12.0, 14.0],
+            [25, 25, 20, 15, 15],
+            "特邀番外：景顺沪港深成长低波 A vs 华泰红利低波 五维量化对决看板",
+            "景顺沪港深",
+            "华泰 50",
+            CHARTS_DIR / "特邀_007751_五维战力雷达对决看板.png",
+        )
 
-    if args.bench or (not args.code and not args.all and not args.funnel and not args.radar and not args.battle7):
+    if args.bench or (not args.code and not args.all and not args.funnel and not args.radar and not args.battle7 and not args.battle8 and not args.battle9 and not args.battle10):
         plot_benchmark_vs_hs300()
 
     if args.code:
@@ -762,6 +792,54 @@ def main() -> None:
             "易方达中证",
             "华泰 50",
             CHARTS_DIR / "07_515180_五维战力雷达对决看板.png",
+        )
+
+    if args.battle8:
+        plot_duel_vs_512890(
+            "159905",
+            "工银深证红利ETF",
+            output_path=CHARTS_DIR / "08_159905_vs_512890_对决走势.png",
+        )
+        plot_radar_board_duel(
+            [9.0, 10.0, 8.0, 6.5, 11.5],
+            [18.0, 23.0, 18.0, 12.0, 14.0],
+            [25, 25, 20, 15, 15],
+            "第 8 战：工银深证红利 ETF vs 华泰红利低波 五维量化对决看板",
+            "工银深证",
+            "华泰 50",
+            CHARTS_DIR / "08_159905_五维战力雷达对决看板.png",
+        )
+
+    if args.battle9:
+        plot_duel_vs_512890(
+            "513690",
+            "博时港股红利ETF",
+            output_path=CHARTS_DIR / "09_513690_vs_512890_对决走势.png",
+        )
+        plot_radar_board_duel(
+            [11.5, 11.5, 12.5, 11.5, 12.5],
+            [18.0, 23.0, 18.0, 12.0, 14.0],
+            [25, 25, 20, 15, 15],
+            "第 9 战：博时港股红利 ETF vs 华泰红利低波 五维量化对决看板",
+            "博时港股",
+            "华泰 50",
+            CHARTS_DIR / "09_513690_五维战力雷达对决看板.png",
+        )
+
+    if args.battle10:
+        plot_duel_vs_512890(
+            "007751",
+            "景顺沪港深成长低波A",
+            output_path=CHARTS_DIR / "特邀_007751_vs_512890_对决走势.png",
+        )
+        plot_radar_board_duel(
+            [15.5, 22.0, 16.5, 12.5, 12.0],
+            [18.0, 23.0, 18.0, 12.0, 14.0],
+            [25, 25, 20, 15, 15],
+            "特邀番外：景顺沪港深成长低波 A vs 华泰红利低波 五维量化对决看板",
+            "景顺沪港深",
+            "华泰 50",
+            CHARTS_DIR / "特邀_007751_五维战力雷达对决看板.png",
         )
 
     if args.all:
@@ -836,6 +914,33 @@ def main() -> None:
             "易方达中证",
             "华泰 50",
             CHARTS_DIR / "07_515180_五维战力雷达对决看板.png",
+        )
+        plot_radar_board_duel(
+            [9.0, 10.0, 8.0, 6.5, 11.5],
+            [18.0, 23.0, 18.0, 12.0, 14.0],
+            [25, 25, 20, 15, 15],
+            "第 8 战：工银深证红利 ETF vs 华泰红利低波 五维量化对决看板",
+            "工银深证",
+            "华泰 50",
+            CHARTS_DIR / "08_159905_五维战力雷达对决看板.png",
+        )
+        plot_radar_board_duel(
+            [11.5, 11.5, 12.5, 11.5, 12.5],
+            [18.0, 23.0, 18.0, 12.0, 14.0],
+            [25, 25, 20, 15, 15],
+            "第 9 战：博时港股红利 ETF vs 华泰红利低波 五维量化对决看板",
+            "博时港股",
+            "华泰 50",
+            CHARTS_DIR / "09_513690_五维战力雷达对决看板.png",
+        )
+        plot_radar_board_duel(
+            [15.5, 22.0, 16.5, 12.5, 12.0],
+            [18.0, 23.0, 18.0, 12.0, 14.0],
+            [25, 25, 20, 15, 15],
+            "特邀番外：景顺沪港深成长低波 A vs 华泰红利低波 五维量化对决看板",
+            "景顺沪港深",
+            "华泰 50",
+            CHARTS_DIR / "特邀_007751_五维战力雷达对决看板.png",
         )
         battles = [
             ("515100", "景顺长城红利低波100ETF", CHARTS_DIR / "01_515100_vs_512890_对决走势.png"),
